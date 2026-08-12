@@ -1,4 +1,5 @@
 import React from 'react';
+import logoImg from '../assets/logo.jpg';
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg' | 'xl';
@@ -62,7 +63,7 @@ export const Logo: React.FC<LogoProps> = ({
         <div className="absolute -inset-1 bg-gradient-to-r from-[#FF4E00] to-[#FF8700] rounded-full opacity-40 blur-sm group-hover:opacity-80 transition duration-300" />
         <div className={`relative ${config.badge} rounded-full overflow-hidden border-2 border-white/10 group-hover:border-[#FF4E00]/50 transition-colors duration-300 shadow-2xl`}>
           <img 
-            src="/logo.jpg" 
+            src={logoImg} 
             alt="OFC Gym Logo" 
             className="w-full h-full object-cover"
           />
