@@ -19,9 +19,9 @@ export const DEFAULT_GYM_CONFIG: GymBusinessConfig = {
   googleMapsQuery: 'OFC Gym 21 opposite Chowpatty Mumbai Maharashtra 400007',
   googleMapsEmbedUrl:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.789123456789!2d72.8126!3d18.9554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce123456789%3A0x0!2s21%2C%20Opposite%20Chowpatty%2C%20Girgaon%2C%20Mumbai%2C%20Maharashtra%20400007!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-  phone: '+91 98200 00000',
+  phone: '+91 87798 10082',
   email: 'contact@ofcgym.in',
-  whatsappNumber: '919820000000',
+  whatsappNumber: '918779810082',
   operatingHours: {
     weekdays: 'Monday – Saturday: 6:00 AM – 10:00 PM',
     sunday: 'Sunday: 7:00 AM – 1:00 PM',
