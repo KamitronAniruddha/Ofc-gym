@@ -1,5 +1,4 @@
 import React from 'react';
-import { Dumbbell } from 'lucide-react';
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg' | 'xl';
@@ -58,27 +57,15 @@ export const Logo: React.FC<LogoProps> = ({
 
   return (
     <div className={`flex items-center ${config.gap} select-none ${className}`}>
-      {/* Emblem Badge with Dumbbell */}
+      {/* Actual Logo Image */}
       <div className="relative group shrink-0">
-        {/* Glow backdrop on hover or animation */}
-        <div className="absolute -inset-1 bg-gradient-to-r from-[#FF4E00] to-[#FF8700] rounded-none opacity-40 blur-sm group-hover:opacity-80 transition duration-300" />
-        
-        {/* Outer Hexagon / Shield Container */}
-        <div
-          className={`relative ${config.badge} bg-[#0A0A0A] ${config.badgeBorder} border-[#FF4E00] flex items-center justify-center shadow-2xl overflow-hidden transition-transform duration-300 group-hover:scale-105`}
-          style={{ clipPath: 'polygon(12% 0, 100% 0, 100% 88%, 88% 100%, 0 100%, 0 12%)' }}
-        >
-          {/* Subtle diagonal stripe texture */}
-          <div className="absolute inset-0 bg-[radial-gradient(#FF4E00_1px,transparent_1px)] [background-size:8px_8px] opacity-20" />
-          <div className="absolute inset-0 bg-gradient-to-br from-[#FF4E00]/20 via-transparent to-black/80" />
-
-          {/* Integrated Dumbbell & OFC Monogram */}
-          <div className="relative z-10 flex items-center justify-center text-white">
-            <Dumbbell className={`${config.icon} text-[#FF4E00] ${animated ? 'animate-pulse' : ''} drop-shadow-[0_0_8px_rgba(255,78,0,0.8)] transform -rotate-12 group-hover:rotate-0 transition-transform duration-300`} />
-          </div>
-
-          {/* High-voltage corner tag */}
-          <div className="absolute top-0 right-0 w-2 h-2 bg-[#FF4E00]" />
+        <div className="absolute -inset-1 bg-gradient-to-r from-[#FF4E00] to-[#FF8700] rounded-full opacity-40 blur-sm group-hover:opacity-80 transition duration-300" />
+        <div className={`relative ${config.badge} rounded-full overflow-hidden border-2 border-white/10 group-hover:border-[#FF4E00]/50 transition-colors duration-300 shadow-2xl`}>
+          <img 
+            src="/logo.jpg" 
+            alt="OFC Gym Logo" 
+            className="w-full h-full object-cover"
+          />
         </div>
       </div>
 

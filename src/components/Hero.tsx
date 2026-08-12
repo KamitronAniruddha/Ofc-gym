@@ -69,8 +69,15 @@ export const Hero: React.FC<HeroProps> = ({
             transition={{ duration: 0.7, delay: 0.2 }}
             className="text-[52px] sm:text-[80px] lg:text-[104px] leading-[0.9] font-bold tracking-tight uppercase text-white font-display"
           >
-            TRAIN HARD.<br />
-            <span className="text-transparent text-stroke-white">
+            <span className="flex items-center gap-4 flex-wrap mb-2 sm:mb-0">
+              <span>TRAIN HARD.</span>
+              <img 
+                src="/logo.jpg" 
+                alt="OFC Gym Logo" 
+                className="w-14 h-14 sm:w-20 sm:h-20 lg:w-28 lg:h-28 rounded-full border-2 sm:border-4 border-white/20 shadow-xl object-cover shrink-0" 
+              />
+            </span>
+            <span className="text-transparent text-stroke-white block mt-2 lg:mt-4">
               LIVE STRONG.
             </span>
           </motion.h1>

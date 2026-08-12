@@ -7,6 +7,7 @@ import { AnnouncementBanner } from './components/AnnouncementBanner';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
+import { VideoSection } from './components/VideoSection';
 import { FacilitiesSection } from './components/FacilitiesSection';
 import { MembershipSection } from './components/MembershipSection';
 import { WhyChooseUs } from './components/WhyChooseUs';
@@ -91,6 +92,9 @@ export default function App() {
         businessName={config.businessName}
         address={`${config.address}, ${config.city}`}
       />
+
+      {/* Video Section */}
+      <VideoSection />
 
       {/* Facilities Section */}
       <FacilitiesSection
