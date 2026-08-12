@@ -1,0 +1,6 @@
+{
+  "name": "OFC Gym • Chowpatty, Mumbai",
+  "description": "Official premium web application and enquiry portal for OFC Gym, located opposite Chowpatty, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
