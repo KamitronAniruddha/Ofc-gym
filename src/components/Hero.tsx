@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { MapPin, ChevronDown, Dumbbell, Compass, ArrowRight, ShieldCheck } from 'lucide-react';
 import heroBgAsset from '../assets/images/ofc_hero_bg_1786506666614.jpg';
-import logoImg from '../assets/logo.jpg';
+import { logoBase64 } from '../assets/logoBase64';
 
 interface HeroProps {
   headline: string;
@@ -73,7 +73,7 @@ export const Hero: React.FC<HeroProps> = ({
             <span className="flex items-center gap-4 flex-wrap mb-2 sm:mb-0">
               <span>TRAIN HARD.</span>
               <img 
-                src={logoImg} 
+                src={logoBase64} 
                 alt="OFC Gym Logo" 
                 className="w-14 h-14 sm:w-20 sm:h-20 lg:w-28 lg:h-28 rounded-full border-2 sm:border-4 border-white/20 shadow-xl object-cover shrink-0" 
               />
